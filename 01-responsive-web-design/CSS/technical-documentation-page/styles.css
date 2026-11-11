@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+    background-color: #f8f9fa;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+}
+
+#navbar {
+    background-color: #ffffff;
+    border-right: 2px solid #e0e0e0;
+    width: 100%;
+    position: relative;
+}
+
+#navbar header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
+    color: #1a1a1a;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#navbar ul {
+    list-style: none;
+    padding: 0;
+}
+
+#navbar li {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.nav-link {
+    display: block;
+    padding: 15px 25px;
+    color: #4a5568;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+    background-color: #f1f5f9;
+    color: #2563eb;
+}
+
+#main-doc {
+    padding: 30px;
+    max-width: 1000px;
+}
+
+.main-section {
+    margin-bottom: 40px;
+}
+
+.main-section header {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+.main-section p {
+    margin-bottom: 15px;
+    color: #475569;
+}
+
+.main-section ul {
+    margin-left: 30px;
+    margin-bottom: 15px;
+    color: #475569;
+}
+
+.main-section li {
+    margin-bottom: 8px;
+}
+
+code {
+    display: block;
+    background-color: #1e293b;
+    color: #f8fafc;
+    padding: 15px;
+    border-radius: 6px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95rem;
+    margin: 15px 0;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+@media (min-width: 768px) {
+    body {
+        flex-direction: row;
+    }
+
+    #navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 290px;
+        height: 100vh;
+        overflow-y: auto;
+    }
+
+    #main-doc {
+        margin-left: 290px;
+        padding: 40px 60px;
+        width: calc(100% - 290px);
+    }
+}

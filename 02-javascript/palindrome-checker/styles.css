@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a23;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.logo-text {
+  font-family: monospace;
+  font-size: 1.8rem;
+  letter-spacing: -1px;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+
+.palindrome-box {
+  background-color: #ffffff;
+  color: #0a0a23;
+  width: 100%;
+  padding: 25px 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 43, 255, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.palindrome-box label {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+#text-input {
+  border: none;
+  border-bottom: 2px solid #5a01a7;
+  outline: none;
+  padding: 5px;
+  font-size: 1.1rem;
+  width: 70%;
+  text-align: center;
+}
+
+#check-btn {
+  background-color: #5a01a7;
+  color: #ffffff;
+  border: none;
+  border-radius: 15px;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#check-btn:hover {
+  background-color: #480088;
+}
+
+.result-text {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 10px;
+  word-break: break-word;
+}
+
+.hidden {
+  display: none;
+}
+
+.hint-box {
+  background-color: #00471b;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #002c11;
+  font-size: 1.1rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.italic-text {
+  font-style: italic;
+}
