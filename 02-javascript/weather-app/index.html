@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atmosphere — Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="weather-app">
+      <header class="app-header">
+        <p class="eyebrow">METEOROLOGICAL FEED</p>
+        <h1>Atmosphere</h1>
+      </header>
+
+      <section class="controls" aria-label="City selector">
+        <select id="city-select" aria-label="Choose a city">
+          <option value=""></option>
+          <option value="new york">New York</option>
+          <option value="los angeles">Los Angeles</option>
+          <option value="chicago">Chicago</option>
+          <option value="paris">Paris</option>
+          <option value="tokyo">Tokyo</option>
+          <option value="london">London</option>
+        </select>
+
+        <button id="get-weather-btn" type="button">Get Weather</button>
+      </section>
+
+      <section id="weather-display" class="weather-card">
+        <div class="location-banner">
+          <span class="pin" aria-hidden="true">◉</span>
+          <h2 id="location"></h2>
+        </div>
+
+        <div class="hero-readout">
+          <img id="weather-icon" src="" alt="" />
+          <div class="temp-group">
+            <p id="main-temperature" class="main-temp"></p>
+            <p id="weather-main" class="condition-label"></p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-tile">
+            <span class="metric-label">Feels Like</span>
+            <strong id="feels-like" class="metric-value"></strong>
+          </div>
+
+          <div class="metric-tile">
+            <span class="metric-label">Humidity</span>
+            <strong id="humidity" class="metric-value"></strong>
+          </div>
+
+          <div class="metric-tile">
+            <span class="metric-label">Wind Speed</span>
+            <strong id="wind" class="metric-value"></strong>
+          </div>
+
+          <div class="metric-tile">
+            <span class="metric-label">Wind Gust</span>
+            <strong id="wind-gust" class="metric-value"></strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
